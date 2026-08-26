@@ -1,0 +1,67 @@
+{
+  "model_version": "lightgbm-1.0.0",
+  "algorithm": "LightGBM (calibrated)",
+  "training_date": "UNKNOWN - fill in from training run logs",
+  "lightgbm_version": "4.6.0",
+  "feature_count": 57,
+  "hyperparameters": {
+    "boosting_type": "gbdt",
+    "class_weight": null,
+    "colsample_bytree": 0.7,
+    "importance_type": "split",
+    "learning_rate": 0.02,
+    "max_depth": 3,
+    "min_child_samples": 75,
+    "min_child_weight": 0.001,
+    "min_split_gain": 0.01,
+    "n_estimators": 1500,
+    "n_jobs": -1,
+    "num_leaves": 31,
+    "objective": "binary",
+    "random_state": 42,
+    "reg_alpha": 5.0,
+    "reg_lambda": 0.0,
+    "subsample": 0.95,
+    "subsample_for_bin": 200000,
+    "subsample_freq": 0,
+    "metric": "average_precision",
+    "max_bin": 63,
+    "scale_pos_weight": 6.808415756057531,
+    "verbose": -1
+  },
+  "scale_pos_weight": 6.808415756057531,
+  "best_iteration": 759,
+  "classification_threshold": 0.081,
+  "risk_thresholds": {
+    "low_max": 0.081,
+    "medium_max": 0.5
+  },
+  "calibration": {
+    "method": "isotonic",
+    "applied": true,
+    "improvement_pct": 52.96895388301549
+  },
+  "validation_metrics": {
+    "roc_auc": 0.6907549788168521,
+    "pr_auc": 0.2117177090626711
+  },
+  "final_test_metrics": {
+    "roc_auc": 0.6858070202176264,
+    "pr_auc": 0.20218329827341852,
+    "brier_score": 0.0851404470918934,
+    "threshold": 0.081,
+    "accuracy": 0.55048,
+    "precision": 0.1455860133822577,
+    "recall": 0.7250739048642838,
+    "f1": 0.24248415943917673,
+    "f2": 0.403698826909265,
+    "specificity": 0.5312472246070044,
+    "predicted_churn_pct": 49.41866666666667,
+    "actual_churn_captured": 10792,
+    "tn": 71780,
+    "fp": 63336,
+    "fn": 4092,
+    "tp": 10792
+  },
+  "random_state": 42
+}

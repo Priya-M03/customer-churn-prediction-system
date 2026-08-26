@@ -1,0 +1,23 @@
+{
+  "final_label": "new single LightGBM (scale_pos_weight=0.5x)",
+  "threshold": 0.371,
+  "threshold_only_achieved_target": false,
+  "test_metrics": {
+    "roc_auc": 0.6864108704500431,
+    "pr_auc": 0.20750655252175784,
+    "brier_score": 0.1355925376267399,
+    "threshold": 0.371,
+    "accuracy": 0.6997533333333333,
+    "precision": 0.17562770283353774,
+    "recall": 0.5484412792260145,
+    "f1": 0.26605609243355116,
+    "f2": 0.38499268971371975,
+    "specificity": 0.7164214452766512,
+    "predicted_churn_pct": 30.986000000000004,
+    "actual_churn_captured": 8163,
+    "tn": 96800,
+    "fp": 38316,
+    "fn": 6721,
+    "tp": 8163
+  }
+}

@@ -1,0 +1,13 @@
+issue,affected_column,affected_rows,treatment,reason
+"age outside [0, 100]",age,0,none (no violations found),domain sanity bound check
+"annual_income outside [0, None]",annual_income,0,none (no violations found),domain sanity bound check
+"monthlycharges outside [0, None]",monthlycharges,0,none (no violations found),domain sanity bound check
+"totalcharges outside [0, None]",totalcharges,0,none (no violations found),domain sanity bound check
+"tenure outside [0, None]",tenure,0,none (no violations found),domain sanity bound check
+"customer_satisfaction outside [1, 9]",customer_satisfaction,0,none (no violations found),domain sanity bound check
+"num_complaints outside [0, None]",num_complaints,0,none (no violations found),domain sanity bound check
+"num_service_calls outside [0, None]",num_service_calls,0,none (no violations found),domain sanity bound check
+"late_payments outside [0, None]",late_payments,0,none (no violations found),domain sanity bound check
+"avg_monthly_gb outside [0, None]",avg_monthly_gb,0,none (no violations found),domain sanity bound check
+"credit_score outside [300, 850]",credit_score,0,none (no violations found),domain sanity bound check
+"days_since_last_interaction outside [0, None]",days_since_last_interaction,0,none (no violations found),domain sanity bound check

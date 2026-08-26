@@ -1,0 +1,13 @@
+{
+  "value_counts": {
+    "0": 900773,
+    "1": 99227
+  },
+  "percentage_distribution": {
+    "0": 90.077,
+    "1": 9.923
+  },
+  "missing_target_values": 0,
+  "is_imbalanced": true,
+  "minority_class_percentage": 9.923
+}

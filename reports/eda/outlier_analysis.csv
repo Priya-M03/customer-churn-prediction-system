@@ -1,0 +1,15 @@
+column,lower_bound,upper_bound,num_outliers,pct_outliers
+avg_monthly_gb,-44.74,108.81,56428,5.94
+dependents,-1.5,2.5,47406,4.741
+days_since_last_interaction,-63.0,137.0,47040,4.704
+annual_income,-28431.3,134618.99,44871,4.626
+totalcharges,-2715.16,5817.35,45654,4.565
+num_complaints,-1.5,2.5,33220,3.424
+monthlycharges,25.2,145.97,9740,0.974
+late_payments,-1.5,2.5,7914,0.791
+num_service_calls,-2.0,6.0,7809,0.781
+credit_score,437.5,921.5,3456,0.36
+age,2.5,86.5,2555,0.256
+tenure,-34.5,73.5,0,0.0
+num_services,-2.0,6.0,0,0.0
+customer_satisfaction,-2.0,14.0,0,0.0
